@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -72,3 +73,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 =======
 # landing-page
 >>>>>>> ee00c3e28ebae7afde92bf754e5195fb9b60da43
+=======
+# landingreact
+>>>>>>> 14c3cc899631d30ac146c84399a233c6fc8f4e46
