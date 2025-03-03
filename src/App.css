@@ -1,3 +1,4 @@
+/* 🌐 Estilos generales */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -12,6 +13,7 @@ body {
   padding-bottom: 20px;
 }
 
+/* 🖼️ Fondo de la aplicación */
 .background {
   position: absolute;
   top: 0;
@@ -24,6 +26,8 @@ body {
   z-index: -1;
 }
 
+
+/* 🔹 Área del logo */
 .logos {
   position: absolute;
   top: 10px;
@@ -33,76 +37,119 @@ body {
 }
 
 .logo {
-  width: 215px; /* Aumenta el tamaño del logo */
+  width: 200px; /* Aumentado para que sea más visible */
   height: auto;
   margin: 10px;
 }
 
-
+/* 🏷️ Título principal */
 .title {
   margin-top: 20px;
-  font-size: 2.5rem;
-  color: #fff;
+  font-size: 2rem;
+  color: #000; /* Color negro */
 }
 
+/* 📦 Contenedor de iconos en cuadrícula */
+/* 📦 Contenedor de iconos en cuadrícula */
 .icons-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Aumenta el tamaño mínimo de las tarjetas */
-  gap: 20px 50px; /* Aumenta la separación horizontal (40px) más que la vertical (20px) */
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Aumentar el tamaño mínimo de las tarjetas */
+  gap: 50px; /* Más espacio entre las tarjetas */
   padding: 20px;
   justify-content: center;
-  max-width: 900px; /* Aumenta el ancho máximo para dar espacio a las tarjetas más grandes */
+  max-width: 900px;
   margin: 0 auto;
 }
 
+/* 🎯 Tarjetas de iconos */
 .icon-card {
   text-decoration: none;
   display: flex;
   flex-direction: column;
   align-items: center;
   background: rgba(255, 255, 255, 0.9);
-  padding: 16px; /* Aumenta el tamaño de las tarjetas */
+  padding: 20px; /* Aumentar el padding dentro de las tarjetas */
   border-radius: 10px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
   transition: background 0.3s ease-in-out;
 }
 
-
+/* 🔵 Círculo del icono */
 .icon-circle {
-  width: 80px;
-  height: 80px;
+  width: 100px;  /* Aumentar el tamaño del círculo */
+  height: 100px; /* Aumentar el tamaño del círculo */
   background-color: white;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-  margin-bottom: 10px;
+  margin-bottom: 15px; /* Aumentar el margen inferior para más separación */
 }
 
+/* 🖼️ Imagen del icono */
 .icon-image {
-  width: 50px;
-  height: 50px;
+  width: 60px;  /* Aumentar el tamaño de las imágenes de los iconos */
+  height: 60px; /* Aumentar el tamaño de las imágenes de los iconos */
+}
+
+/* 📱 Diseño Responsive */
+@media (max-width: 768px) {
+  /* Ajustes para tablets */
+  .icons-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Aumentar el tamaño de las tarjetas en tablets */
+    gap: 40px; /* Aumentar el espacio entre iconos */
+  }
+
+  .icon-circle {
+    width: 90px; /* Aumentar tamaño en tablets */
+    height: 90px; /* Aumentar tamaño en tablets */
+  }
+
+  .icon-image {
+    width: 55px; /* Aumentar el tamaño de la imagen en tablets */
+    height: 55px; /* Aumentar el tamaño de la imagen en tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Ajustes para móviles pequeños */
+  .icons-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); /* Ajustar tamaño en móviles */
+    gap: 30px; /* Más espacio en móviles pequeños */
+  }
+
+  .icon-circle {
+    width: 80px; /* Ajustar tamaño en móviles pequeños */
+    height: 80px; /* Ajustar tamaño en móviles pequeños */
+  }
+
+  .icon-image {
+    width: 50px; /* Ajustar tamaño en móviles pequeños */
+    height: 50px; /* Ajustar tamaño en móviles pequeños */
+  }
 }
 
 .icon-card h3 {
   margin: 10px 0 5px;
-  font-size: 1.2rem;
+  font-size: 1rem;
   color: #333;
 }
 
 .icon-card p {
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   color: #555;
 }
 
+/* ✨ Efecto hover en los iconos */
 .icon-card:hover {
   background: #3a7fec;
   color: white;
   cursor: pointer;
 }
 
+/* ➕ Botón para agregar iconos */
 .add-icon-btn {
   position: absolute;
   top: 10px;
@@ -111,7 +158,7 @@ body {
   color: white;
   border: none;
   padding: 10px 15px;
-  font-size: 16px;
+  font-size: 14px;
   border-radius: 5px;
   cursor: pointer;
 }
@@ -120,7 +167,7 @@ body {
   background-color: #2c5db3;
 }
 
-/* Modal */
+/* 🏠 Modal para agregar iconos */
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -137,10 +184,10 @@ body {
   left: 50%;
   transform: translate(-50%, -50%);
   background: white;
-  padding: 20px;
+  padding: 15px;
   border-radius: 10px;
   z-index: 20;
-  width: 300px;
+  width: 280px;
 }
 
 .modal input {
@@ -163,4 +210,71 @@ body {
 
 .modal button:hover {
   background: #2c5db3;
+}
+
+/* 📱 Diseño Responsive */
+@media (max-width: 768px) {
+  /* Ajustes para tablets */
+  .logos {
+    top: 5px;
+    left: 5px;
+  }
+
+  .logo {
+    width: 180px; /* Se ajusta en tablets */
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .icons-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 25px; /* Más espacio entre tarjetas */
+  }
+
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+  }
+
+  .icon-image {
+    width: 40px;
+    height: 40px;
+  }
+
+  .add-icon-btn {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .modal {
+    width: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Ajustes para móviles pequeños */
+  .logo {
+    width: 160px; /* Se ajusta en móviles */
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .icons-grid {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 20px; /* Un poco más de espacio */
+  }
+
+  .icon-circle {
+    width: 50px;
+    height: 50px;
+  }
+
+  .icon-image {
+    width: 35px;
+    height: 35px;
+  }
 }

@@ -8,6 +8,7 @@ import icon4 from './assets/icon4.png';
 import icon5 from './assets/icon5.png';
 import icon6 from './assets/icon6.png';
 
+
 const App = () => {
   const [icons, setIcons] = useState([
     { id: 1, name: "Jornadas de Vacunación", description: "Visualiza las jornadas realizadas", link: "#jornadas", image: icon1 },
