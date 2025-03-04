@@ -8,7 +8,6 @@ import icon4 from './assets/icon4.png';
 import icon5 from './assets/icon5.png';
 import icon6 from './assets/icon6.png';
 
-
 const App = () => {
   const [icons, setIcons] = useState([
     { id: 1, name: "Jornadas de Vacunación", description: "Visualiza las jornadas realizadas", link: "#jornadas", image: icon1 },
@@ -40,17 +39,16 @@ const App = () => {
 
   return (
     <div className="app">
-      <div className="logos">
-        <img src={logodef} alt="Logo Principal" className="logo" />
+      <div className="header">
+        <div className="logos">
+          <img src={logodef} alt="Logo Principal" className="logo" />
+        </div>
+        <h1 className="title">
+          <span style={{ color: 'black' }}>Bienvenido a Portal de datos  oficina de coordinacion <br></br> de la gestion desconcentrada de la rectoria(OCGDR)</span> 
+          <span style={{ color: 'rgb(58,127,236)' }}> Salud</span>
+        </h1>
+        <button className="add-icon-btn" onClick={() => setShowModal(true)}>+ Agregar Ícono</button>
       </div>
-
-      <button className="add-icon-btn" onClick={() => setShowModal(true)}>+ Agregar Ícono</button>
-
-      <h1 className="title">
-  <span style={{ color: 'black' }}>Bienvenido a <br /> DataRD</span> 
-  <span style={{ color: 'rgb(58,127,236)' }}> Salud</span>
-</h1>
-
 
       <div className="icons-grid">
         {icons.map(icon => (
@@ -74,6 +72,7 @@ const App = () => {
             <input type="text" name="link" placeholder="URL" onChange={handleChange} />
             <input type="text" name="image" placeholder="URL de la imagen" onChange={handleChange} />
             <button onClick={handleAddIcon}>Guardar</button>
+            <button className="close-btn" onClick={() => setShowModal(false)}>Cerrar</button>
           </div>
         </>
       )}
